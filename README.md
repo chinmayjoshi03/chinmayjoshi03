@@ -115,7 +115,7 @@ const chinmay = {
 <tr>
 <td width="50%" valign="top">
 
-### 🐍 Slytherin DEX
+### 🐍 [Slytherin DEX](https://github.com/chinmayjoshi03/slytherin)
 <sub>**Blockchain / DeFi** · Feb – May 2026</sub>
 
 API-first, fully on-chain **AMM decentralized exchange on Algorand**. Fintechs and wallets can plug in token swaps through simple REST APIs.
@@ -131,7 +131,7 @@ API-first, fully on-chain **AMM decentralized exchange on Algorand**. Fintechs a
 </td>
 <td width="50%" valign="top">
 
-### 🧬 eDNA Biodiversity AI
+### 🧬 [Genesis · eDNA Biodiversity AI](https://github.com/chinmayjoshi03/Genesis)
 <sub>**Smart India Hackathon** · Aug – Sep 2025</sub>
 
 AI pipeline that identifies taxonomy and assesses biodiversity from **deep-sea eDNA** datasets.
