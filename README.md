@@ -8,7 +8,7 @@
 
 ## About Me
 
-🎓 **Third-year IT Engineering Student** at SPPU, India  
+🎓 **Fourth-year IT Engineering Student** at SPPU, India  
 💻 **Passionate Full-Stack & Mobile Developer** focused on creating impactful applications  
 🔍 **Exploring cutting-edge technologies** including AI/ML, AR/VR, and Blockchain  
 🚀 **Currently building** with React Native, Firebase, and Node.js  
